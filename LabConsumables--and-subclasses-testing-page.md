@@ -11,15 +11,15 @@ name
 
 lotNumber
 * Set Method
-  * Valid Test Case: 
-  * Invalid Test Case:
+  * Valid Test Case: OK 10/26/26
+  * Invalid Test Case: OK 10/26/26
 * Get Method
   * Valid Test Case: OK 10/23/26
 
 expDate
 * Set Method
-  * Valid Test Case:
-  * Invalid Test Case:
+  * Valid Test Case: 
+  * Invalid Test Case: OK 10/26/26
 * Get Method
   * Valid Test Case: OK 10/23/26
 
