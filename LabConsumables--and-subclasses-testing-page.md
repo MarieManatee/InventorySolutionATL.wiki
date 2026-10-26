@@ -18,15 +18,15 @@ lotNumber
 
 expDate
 * Set Method
-  * Valid Test Case: 
+  * Valid Test Case: OK 10/26/26
   * Invalid Test Case: OK 10/26/26
 * Get Method
   * Valid Test Case: OK 10/23/26
 
 purchaseNum
 * Set Method
-  * Valid Test Case: 
-  * Invalid Test Case:
+  * Valid Test Case: OK 10/26/26
+  * Invalid Test Case: OK 10/26/26
 * Get Method
   * Valid Test Case: OK 10/23/26
 
@@ -36,7 +36,7 @@ LabReagent
 
 lotStatus
 * Set Method
-  * Valid Test Case:
+  * Valid Test Case: 
   * Invalid Test Case:
 * Get Method
   * Valid Test Case:
